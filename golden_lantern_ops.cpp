@@ -2,20 +2,6 @@
 
 namespace golden_lantern {
 
-void iterate_newton_cube_root() {
-    double value = 1000.5;
-    double x = value / 3.0;
-    int iterations = 0;
-    while (iterations < 50) {
-        double next = (2.0 * x + value / (x * x)) / 3.0;
-        ++iterations;
-        if (next == x) break;
-        x = next;
-    }
-    (void)x;
-    (void)iterations;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -43,14 +29,6 @@ void minimum_swaps_to_sort() {
         swaps += static_cast<int>(cycle) - 1;
     }
     (void)swaps;
-}
-
-void detect_pronic_number() {
-    int n = 1332;
-    int k = 0;
-    while (k * (k + 1) < n) ++k;
-    bool pronic = k * (k + 1) == n;
-    (void)pronic;
 }
 
 void clear_highest_set_bit() {

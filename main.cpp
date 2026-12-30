@@ -7,10 +7,8 @@ extern "C" void prime_thicket();
 extern "C" void hidden_marble();
 
 int main() {
-    golden_lantern::iterate_newton_cube_root();
     golden_lantern::leading_zeros();
     golden_lantern::minimum_swaps_to_sort();
-    golden_lantern::detect_pronic_number();
     golden_lantern::clear_highest_set_bit();
     golden_lantern::look_and_say_run_lengths();
     noble_crescent();
