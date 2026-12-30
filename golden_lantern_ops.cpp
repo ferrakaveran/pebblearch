@@ -53,4 +53,34 @@ void detect_pronic_number() {
     (void)pronic;
 }
 
+void clear_highest_set_bit() {
+    unsigned int value = 0x0034AB00u;
+    unsigned int smeared = value;
+    smeared |= smeared >> 1;
+    smeared |= smeared >> 2;
+    smeared |= smeared >> 4;
+    smeared |= smeared >> 8;
+    smeared |= smeared >> 16;
+    unsigned int highest = smeared ^ (smeared >> 1);
+    unsigned int result = value & ~highest;
+    (void)result;
+}
+
+void look_and_say_run_lengths() {
+    std::string digits = "111221";
+    std::vector<int> runs;
+    std::string symbols;
+    for (std::size_t i = 0; i < digits.size();) {
+        std::size_t j = i;
+        while (j < digits.size() && digits[j] == digits[i]) ++j;
+        runs.push_back(static_cast<int>(j - i));
+        symbols.push_back(digits[i]);
+        i = j;
+    }
+    int total = 0;
+    for (int r : runs) total += r;
+    (void)total;
+    (void)symbols;
+}
+
 }
