@@ -8,8 +8,6 @@ extern "C" void hidden_marble();
 
 int main() {
     golden_lantern::leading_zeros();
-    golden_lantern::minimum_swaps_to_sort();
-    golden_lantern::clear_highest_set_bit();
     golden_lantern::look_and_say_run_lengths();
     noble_crescent();
     sable_delta();
