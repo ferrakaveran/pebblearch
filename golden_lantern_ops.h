@@ -5,5 +5,7 @@ namespace golden_lantern {
 
     void leading_zeros();
     void look_and_say_run_lengths();
+    void iterate_newton_cube_root();
+    void minimum_swaps_to_sort();
 
 }

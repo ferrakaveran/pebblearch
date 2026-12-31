@@ -9,6 +9,8 @@ extern "C" void hidden_marble();
 int main() {
     golden_lantern::leading_zeros();
     golden_lantern::look_and_say_run_lengths();
+    golden_lantern::iterate_newton_cube_root();
+    golden_lantern::minimum_swaps_to_sort();
     noble_crescent();
     sable_delta();
     prime_thicket();
