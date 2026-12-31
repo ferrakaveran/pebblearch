@@ -62,4 +62,25 @@ void minimum_swaps_to_sort() {
     (void)swaps;
 }
 
+void detect_pronic_number() {
+    int n = 1332;
+    int k = 0;
+    while (k * (k + 1) < n) ++k;
+    bool pronic = k * (k + 1) == n;
+    (void)pronic;
+}
+
+void clear_highest_set_bit() {
+    unsigned int value = 0x0034AB00u;
+    unsigned int smeared = value;
+    smeared |= smeared >> 1;
+    smeared |= smeared >> 2;
+    smeared |= smeared >> 4;
+    smeared |= smeared >> 8;
+    smeared |= smeared >> 16;
+    unsigned int highest = smeared ^ (smeared >> 1);
+    unsigned int result = value & ~highest;
+    (void)result;
+}
+
 }
