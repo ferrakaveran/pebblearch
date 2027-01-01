@@ -83,4 +83,40 @@ void clear_highest_set_bit() {
     (void)result;
 }
 
+void sum_sobel_edge_magnitude() {
+    std::vector<std::vector<int>> img = {{0, 0, 0, 9, 9}, {0, 0, 0, 9, 9}, {0, 0, 0, 9, 9}, {0, 0, 0, 9, 9}, {0, 0, 0, 9, 9}};
+    const int gx[3][3] = {{-1, 0, 1}, {-2, 0, 2}, {-1, 0, 1}};
+    const int gy[3][3] = {{-1, -2, -1}, {0, 0, 0}, {1, 2, 1}};
+    int magnitude_sum = 0;
+    for (int r = 1; r < 4; ++r)
+        for (int c = 1; c < 4; ++c) {
+            int sx = 0, sy = 0;
+            for (int dr = -1; dr <= 1; ++dr)
+                for (int dc = -1; dc <= 1; ++dc) {
+                    sx += img[r + dr][c + dc] * gx[dr + 1][dc + 1];
+                    sy += img[r + dr][c + dc] * gy[dr + 1][dc + 1];
+                }
+            magnitude_sum += (sx < 0 ? -sx : sx) + (sy < 0 ? -sy : sy);
+        }
+    int result = magnitude_sum;
+    (void)result;
+}
+
+void measure_largest_plus_sign() {
+    const int n = 5;
+    std::vector<std::pair<int, int>> mines = {{4, 2}};
+    std::vector<std::vector<int>> grid(n, std::vector<int>(n, 1));
+    for (auto [r, c] : mines) grid[r][c] = 0;
+    int best = 0;
+    for (int r = 0; r < n; ++r)
+        for (int c = 0; c < n; ++c) {
+            int order = 0;
+            while (r - order >= 0 && r + order < n && c - order >= 0 && c + order < n &&
+                   grid[r - order][c] && grid[r + order][c] && grid[r][c - order] && grid[r][c + order]) order++;
+            if (order > best) best = order;
+        }
+    int result = best;
+    (void)result;
+}
+
 }

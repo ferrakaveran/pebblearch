@@ -9,5 +9,7 @@ namespace golden_lantern {
     void minimum_swaps_to_sort();
     void detect_pronic_number();
     void clear_highest_set_bit();
+    void sum_sobel_edge_magnitude();
+    void measure_largest_plus_sign();
 
 }

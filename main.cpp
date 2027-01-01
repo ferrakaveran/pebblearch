@@ -13,6 +13,8 @@ int main() {
     golden_lantern::minimum_swaps_to_sort();
     golden_lantern::detect_pronic_number();
     golden_lantern::clear_highest_set_bit();
+    golden_lantern::sum_sobel_edge_magnitude();
+    golden_lantern::measure_largest_plus_sign();
     noble_crescent();
     sable_delta();
     prime_thicket();
